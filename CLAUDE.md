@@ -23,6 +23,7 @@ npx shadcn@latest add [component-name]
 
 ### 技术栈
 - **React 19.1.1** + React Compiler (babel-plugin-react-compiler)
+- **Zustand** - React 状态管理库
 - **TypeScript 5.8.3** - 严格模式配置
 - **Vite** (rolldown-vite@7.1.12) - 基于 Rolldown 的构建工具
 - **Tailwind CSS 4.1.13** - 原子化 CSS 框架
@@ -31,6 +32,7 @@ npx shadcn@latest add [component-name]
 
 ### 目录结构
 - `src/components/ui/` - shadcn/ui 组件
+- `src/store` - 状态管理
 - `src/lib/utils.ts` - 工具函数（包含 cn 函数）
 - `src/App.tsx` - 主应用组件
 - `@/` - TypeScript 路径别名，映射到 `src/`
